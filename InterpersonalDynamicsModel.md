@@ -5,7 +5,7 @@
 ## 人际关系动力学模型
 
 $$
-\dot{R}(t) = D(t)\,S(I(t)) + P(t) - \alpha R(t), \qquad R(-\infty)=0
+\dot{R}(t) = D(t) * S(I(t)) + P(t) - \alpha R(t), \qquad R(-\infty)=0
 $$
 
 $$
@@ -13,7 +13,7 @@ S(I) = \lambda(I)\tanh(kI) + \bigl(1-\lambda(I)\bigr)(k+\delta)I
 $$
 
 $$
-\lambda(I) = \exp\!\left(-\ln 2\left(\frac{I}{I_c}\right)^{2n}\right)
+\lambda(I) = \exp\left(-\ln 2\left(\frac{I}{I_c}\right)^{2n}\right)
 $$
 
 $$
@@ -25,7 +25,7 @@ D(t) = \frac{r_c^{\beta}}{r^{\beta}(t) + r_c^{\beta}}
 $$
 
 $$
-P(t) = \epsilon\tanh\!\left(\frac{R(t)}{R_c}\right)
+P(t) = \epsilon\tanh\left(\frac{R(t)}{R_c}\right)
 $$
 
 ## 模块表
@@ -58,4 +58,4 @@ $$
 
 **v2.0.4**
 
-把偏心效应改为与 $D(t)S(I(t))$ 独立相加：$\dot{R}(t)=D(t)S(I(t))+P(t)-\alpha R(t)$，$P(t)=\epsilon\tanh(R(t)/R_c)$。偏心不再由 $D$ 或 $S$ 放缩，也不受二者调制，模型无逃逸域。参数含义更新为：$R_c>0$ 是偏心判据，“多偏心才算偏心”；$\epsilon>0$ 是偏心因子，“已有的偏心有多强”。“于事无补”现在指敌对关系中的友善行为难以抵消偏见，同时友善关系中的敌对行为也难以抵消偏袒。最新版本，尚未遇到问题。
+把偏心效应改为与 $D(t)S(I(t))$ 独立相加： $\dot{R}(t)=D(t)S(I(t))+P(t)-\alpha R(t)$ ， $P(t)=\epsilon\tanh(R(t)/R_c)$ 。偏心不再由 $D$ 或 $S$ 放缩，也不受二者调制，模型无逃逸域。参数含义更新为： $R_c>0$ 是偏心判据，“多偏心才算偏心”； $\epsilon>0$ 是偏心因子，“已有的偏心有多强”。“于事无补”现在指敌对关系中的友善行为难以抵消偏见，同时友善关系中的敌对行为也难以抵消偏袒。最新版本，尚未遇到问题。
