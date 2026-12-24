@@ -1,0 +1,23 @@
+# 本地内部规划，不随仓库发布
+/DirectoryPlan.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+.env
+
+# Tool and editor caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Simulation raw outputs; curated summaries under results/summary/ may be tracked
+/results/raw/
