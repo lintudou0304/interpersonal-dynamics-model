@@ -1,15 +1,15 @@
 # 人际关系动力学模型
 
-> 当前版本：v2.2.0
+> 当前版本：v2.2.1
 
 ## 人际关系动力学模型
 
 $$
-\dot{R}(t) = D(r(t)) \cdot S(I(t)) + B(R(t),I(t)) - \alpha R(t), \qquad R(-\infty)=0
+\dot{R}(t) = D(r(t)) \cdot S(I(t)) + B(R(t),I(t)) - \alpha R(t)
 $$
 
 $$
-S(I) = \lambda(I)\tanh(kI) + \bigl(1-\lambda(I)\bigr)(k+\Delta k)I
+S(I) = \begin{bmatrix} \lambda(I) & 1-\lambda(I) \end{bmatrix} \begin{bmatrix} \tanh(kI) \\ (k+\Delta k)I \end{bmatrix}
 $$
 
 $$
@@ -25,8 +25,20 @@ D(r) = \frac{r_c^{\beta}}{r^{\beta} + r_c^{\beta}}
 $$
 
 $$
-B(R,I) = \epsilon \left( \tanh\left(\frac{R}{R_{c}}-\gamma\right) + \tanh(\gamma) \right) \sigma\left(\frac{RI}{R_{c}I_{c}}\right),\qquad\sigma(x) = \frac{1}{1+e^{-x}}
+B(R,I) = \epsilon \left( \tanh\left(\frac{R}{R_{c}}-\gamma\right) + \tanh(\gamma) \right) \sigma\left(\frac{RI}{R_{c}I_{c}}\right)
 $$
+
+## 边界约束
+
+$$
+R(-\infty)=0
+$$
+
+## 函数记号
+
+| 记号 | 含义 | 备注 |
+| --- | --- | --- |
+| $\sigma(\cdot)$ | 标准 sigmoid 函数 | $\sigma(x) = \frac{1}{1+e^{-x}}$ |
 
 ## 模块表
 
@@ -37,7 +49,7 @@ $$
 | 遗忘衰减 | $T(s,t)$ | $1$ | $(0,1]$ | 遗忘会减弱交互行为的影响，微分形式中被 $- \alpha R(t)$ 项隐式体现。 |
 | 距离衰减 | $D(r)$ | $1$ | $(0,1)$ | 距离会减弱交互行为的影响。 |
 | 交互距离 | $r(t)$ | $L$ | $r(t)>0$ | 交互行为发生时的物理距离。 |
-| 交互强度 | $I(t)$ | $1$ | $\mathbb{R}$ | 交互行为的性质。 |
+| 交互事件 | $I(t)$ | $1$ | $\mathbb{R}$ | 交互行为的性质。 |
 | 交互权重 | $\lambda(I)$ | $1$ | $(0,1]$ | 交互行为中日常成分的权重。 |
 | 交互贡献 | $S(I)$ | $1$ | $\mathbb{R}$ | 交互行为的公正解释，不受当前关系好坏影响。区分日常行为的习惯化和极端行为的深刻性。 |
 | 解释偏差 | $B(R,I)$ | $1$ | $(-\epsilon(1-\tanh\gamma),\epsilon(1+\tanh\gamma))$ | 交互行为的不公正解释，受当前关系好坏影响。请注意该命名与现有术语的区别和联系。 |
@@ -60,6 +72,8 @@ $$
 
 ## 本轮介绍
 
-**v2.2.0**
+**v2.2.1**
 
-注意到，函数 $f(x) = \tanh(x-a) + \tanh(a)$ 的图像在 $a$ 变化时，跟随拐点 $(a,\tanh(a))$ ，沿着 $a=0$ 时的图像平移，且始终过原点。得益于该函数良好的性质，可以用一个参数引入非对称解释。由于此前 B 已与 S 和 D 分离，不会像 2.0.X 一样存在逃逸域和翻转区的问题。我灵机一动回忆起这个函数时拍案叫绝，私以为是目前为止该模型中最精髓的参数。忍不住用一张图片分享这个函数的性质，同步新建若干目录。补充 README 内容。
+1. 单向模型已经相对完整，继续添加模块会使模型逐渐臃肿，计划补充仿真、图例、文档。
+2. 从模型中独立出边界约束和函数记号，将交互贡献写为矩阵乘法形式。
+3. 将交互强度更名为交互事件，隐式强调 $I_{ab} \equiv I_{ba}$ ，为图结构做铺垫。
