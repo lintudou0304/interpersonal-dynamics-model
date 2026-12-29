@@ -1,0 +1,24 @@
+{
+  "model_version": "v1.2.2",
+  "parameters": {
+    "alpha": 0.2,
+    "beta": 2.0,
+    "r_c": 1.0,
+    "k": 1.0,
+    "delta": 4.0,
+    "I_c": 1.0,
+    "n": 2
+  },
+  "smoke_test": {
+    "I_over_Ic": 0.5,
+    "r_over_rc": 1.0,
+    "R0": 0.0,
+    "R0_nonzero": 0.5,
+    "t0": 0.0,
+    "t_end": 25.0,
+    "n_points": 251,
+    "method": "RK45",
+    "rtol": 1e-9,
+    "atol": 1e-11
+  }
+}

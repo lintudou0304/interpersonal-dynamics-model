@@ -29,3 +29,9 @@
 ### v1.2.2
 
 把积分形式改写成微分形式，用关系存量的变化率描述积累、衰减和遗忘。
+
+## 许可
+
+本仓库的文档、图片及其他非代码内容（包括 `src/` 下的 README 等说明文档）采用 [Creative Commons Attribution 4.0 International（CC BY 4.0）](LICENSE.md) 许可。
+
+`src/` 下的源代码文件（如 `.py` 文件）采用 [MIT License](src/LICENSE.md) 许可。
