@@ -9,7 +9,7 @@ $$
 $$
 
 $$
-S(I) = \begin{bmatrix} \lambda(I) & 1-\lambda(I) \end{bmatrix} \begin{bmatrix} \tanh(kI) \\ (k+\Delta k)I \end{bmatrix}
+S(I) = \begin{bmatrix} \lambda(I) & 1-\lambda(I) \end{bmatrix} \begin{bmatrix} \tanh(kI) \\\\ (k+\Delta k)I \end{bmatrix}
 $$
 
 $$
