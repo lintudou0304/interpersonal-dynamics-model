@@ -1,6 +1,6 @@
 # Creative Commons Attribution 4.0 International (CC BY 4.0)
 
-This work is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
+Except for the source code files under `src/` (for example, Python `.py` files), which are licensed under the MIT License (see [src/LICENSE.md](src/LICENSE.md)), the documentation, illustrations, and other non-code materials in this repository—including README and other explanatory documents located under `src/`—are licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
 
 You are free to share and adapt the material for any purpose, including commercially, provided you give appropriate credit, provide a link to the license, and indicate if changes were made.
 

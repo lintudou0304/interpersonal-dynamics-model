@@ -93,3 +93,9 @@
 ### v2.2.1
 
 暂时冻结单向模型，修订部分表述形式，为图结构做铺垫。
+
+## 许可
+
+本仓库的文档、图片及其他非代码内容（包括 `src/` 下的 README 等说明文档）采用 [Creative Commons Attribution 4.0 International（CC BY 4.0）](LICENSE.md) 许可。
+
+`src/` 下的源代码文件（如 `.py` 文件）采用 [MIT License](src/LICENSE.md) 许可。
