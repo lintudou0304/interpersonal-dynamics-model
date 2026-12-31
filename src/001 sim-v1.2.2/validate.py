@@ -1,7 +1,7 @@
 """v1.2.2 模型的最小数值校验入口（不绘图）。
 
 运行：
-    python "src/001 v1.2.2_仿真与可视化/validate.py"
+    python "src/001 sim-v1.2.2/validate.py"
 """
 
 import json
