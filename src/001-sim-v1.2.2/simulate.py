@@ -10,7 +10,7 @@
 5. 排版以信息清楚为先，任何文字和说明框都不得遮挡曲线。
 6. 坐标图占版面主体，不设图外标题、副标题或页脚。
 运行：
-    python "src/001 sim-v1.2.2/simulate.py" --figure IMG001_01
+    python "src/001-sim-v1.2.2/simulate.py" --figure IMG001_01
 """
 
 import argparse
@@ -31,7 +31,7 @@ from model import D, S, lam, rhs, validate_parameters
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 CONFIG_PATH = HERE / "configs" / "baseline.json"
-FIGURE_DIR = ROOT / "img" / "001 sim-v1.2.2"
+FIGURE_DIR = ROOT / "img" / "001-sim-v1.2.2"
 
 # ---------------------------------------------------------------------------
 # 全专题统一的图形标准。后续图从这里取颜色、字号、分辨率和保存方式。

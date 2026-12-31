@@ -19,11 +19,11 @@
 ├── LICENSE.md                      CC BY 4.0 许可
 ├── .gitignore                      忽略规则
 ├── img/                            插图
-│   ├── 000 Gamma's Shift and Lift/
-│   └── 001 sim-v1.2.2/
+│   ├── 000-Gamma's-Shift-and-Lift/
+│   └── 001-sim-v1.2.2/
 └── src/                            代码
-    ├── 000 Gamma's Shift and Lift/
-    ├── 001 sim-v1.2.2/
+    ├── 000-Gamma's-Shift-and-Lift/
+    ├── 001-sim-v1.2.2/
     └── LICENSE.md                  MIT 许可
 ```
 
@@ -89,7 +89,7 @@
 
 在不涉及逃逸域和翻转区的同时，通过单一参数（解释倾向 $\gamma$ ），引入非对称解释，描述面对交互事件时的乐观倾向和悲观倾向。现在解释偏差 $B(R,I)$ 不再对好坏关系一视同仁：倾向往好处解释时，正向偏差的饱和上限提高、负向偏差的幅度上限降低；倾向往坏处解释时相反。倾向为零时，退化为上一版的对称情形。根据 Negativity Effect ，通常认为 $\gamma<0$ 。
 
-![解释倾向对解释偏差函数的影响](<img/000 Gamma's Shift and Lift/interpretation-bias.png>)
+![解释倾向对解释偏差函数的影响](<img/000-Gamma's-Shift-and-Lift/interpretation-bias.png>)
 
 ### v2.2.1
 
@@ -99,7 +99,7 @@
 
 ### sim-v1.2.2
 
-为 1.X 时代的最终产物 v1.2.2 补充了仿真和可视化 [v1.2.2 仿真与可视化](<src/001 sim-v1.2.2/README.md>)，对应标签 `sim-v1.2.2`。重点关注这些问题：
+为 1.X 时代的最终产物 v1.2.2 补充了仿真和可视化 [v1.2.2 仿真与可视化](<src/001-sim-v1.2.2/README.md>)，对应标签 `sim-v1.2.2`。重点关注这些问题：
 1. 交互行为如何转化为人际关系的存量；
 2. 遗忘和距离如何削弱交互行为的影响；
 3. 日常交互行为的习惯化与极端交互行为的深刻性。

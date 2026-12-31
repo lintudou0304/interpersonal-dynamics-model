@@ -76,7 +76,7 @@ $$
 ## 3. 目录与实现
 
 ```text
-src/001 sim-v1.2.2/
+src/001-sim-v1.2.2/
 ├── README.md                本文档
 ├── model.py                 lam / S / D / rhs 与参数校验
 ├── simulate.py              八张叙事图的生成入口
@@ -84,7 +84,7 @@ src/001 sim-v1.2.2/
 └── configs/
     └── baseline.json        基准参数与冒烟测试配置
 
-../../img/001 sim-v1.2.2/
+../../img/001-sim-v1.2.2/
 ├── IMG001_01.png
 ├── IMG001_02.png
 ├── IMG001_03.png
@@ -103,7 +103,7 @@ src/001 sim-v1.2.2/
 
 ### IMG001_01 面对不同强度的交互，人们会认为日常成分在其中占了多大比例？
 
-![IMG001_01](../../img/001%20sim-v1.2.2/IMG001_01.png)
+![IMG001_01](../../img/001-sim-v1.2.2/IMG001_01.png)
 
 $I_c$ 是日常和极端的分界线，我们没有采用 0-1 函数来硬切换，因为这样会破坏全定义域解析的性质（交互强度本身全定义域解析的前提下），而是用权重让从日常到极端的过渡变得平滑。 $n$ 的取值决定了图中边界的陡峭程度，值越大，代表边界越清晰。
 
@@ -115,43 +115,43 @@ $I_c$ 是日常和极端的分界线，我们没有采用 0-1 函数来硬切换
 
 ### IMG001_02 不同强度的交互究竟能对人际关系产生多大贡献？
 
-![IMG001_02](../../img/001%20sim-v1.2.2/IMG001_02.png)
+![IMG001_02](../../img/001-sim-v1.2.2/IMG001_02.png)
 
 别看两边好像能无限延伸，其实日常生活的事情大多落在习惯化主导区，这部分的“渐近线”（其实绿色虚线并非渐近线，只是借这个词表达“接近”的含义）是有界的——人们会对反复发生的事情钝化，也就是边际效益递减。但生离死别、雪中送炭、背信弃义等，可能会落在深刻性主导区——这种事情的影响力是没有上限的，它的渐近线（这回是真的渐近线）是无界的。
 
 ### IMG001_03 线上线下有什么区别？
 
-![IMG001_03](../../img/001%20sim-v1.2.2/IMG001_03.png)
+![IMG001_03](../../img/001-sim-v1.2.2/IMG001_03.png)
 
 说到距离，物理学上常见的形式是平方反比，这里也选它作为这个模块的原型，用 $\beta$ 控制衰减速度。虽然我没有做过任何标定，但我猜 $\beta \approx 2$ 。 $r_c$ 这个参数很有意思，它作为衡量距离远近的尺度，不完全取决于个体本身，而是同时受到外界影响。最明显的影响因素应该是城市半径和交通建设，我判断：科技对 $r_c$ 的影响力未必低于性格。
 
 ### IMG001_04 天地不仁，以万物为刍狗。
 
-![IMG001_04](../../img/001%20sim-v1.2.2/IMG001_04.png)
+![IMG001_04](../../img/001-sim-v1.2.2/IMG001_04.png)
 
 我们总是歌颂人类精神的伟大，宣称爱能够战胜时间和死亡。这种表述作为一种信念当然是存在积极作用的，但真正的自然规律从始至终都是冷血的，它们甚至懒得正眼看人。时间不会向人投下目光，但人本就不需要时间的注视。
 
 ### IMG001_05 萍水相逢，尽是他乡之客。
 
-![IMG001_05](../../img/001%20sim-v1.2.2/IMG001_05.png)
+![IMG001_05](../../img/001-sim-v1.2.2/IMG001_05.png)
 
 其实这张图比记忆曲线更能体现时间的伟力，毕竟被刻意设定的起始值很难引起共鸣。这图的输入模拟的是两段人生的单次交汇，事情的性质就产生了变化，模型的解释力也不可同日而语。
 
 ### IMG001_06 极端行为的深刻性。
 
-![IMG001_06](../../img/001%20sim-v1.2.2/IMG001_06.png)
+![IMG001_06](../../img/001-sim-v1.2.2/IMG001_06.png)
 
 断崖式的互动当然能带来断崖式的变化，远超承受能力的事件可不会被边际效益约束。
 
 ### IMG001_07 日常行为的习惯化。
 
-![IMG001_07](../../img/001%20sim-v1.2.2/IMG001_07.png)
+![IMG001_07](../../img/001-sim-v1.2.2/IMG001_07.png)
 
 如果把输入的占空比设为 $5:2$ ，这个幅值稳定的输入是在模拟什么关系呢？（笑）...什么？你说你是 $6:1$ 甚至 $7:0$ ？泪目了。
 
 ### IMG001_08 好聚好散？好散好聚？
 
-![IMG001_08](../../img/001%20sim-v1.2.2/IMG001_08.png)
+![IMG001_08](../../img/001-sim-v1.2.2/IMG001_08.png)
 
 如果害怕离别就拒绝相遇...那我活在世上岂不是白来一趟！
 
@@ -160,15 +160,15 @@ $I_c$ 是日常和极端的分界线，我们没有采用 0-1 函数来硬切换
 环境为 Python 3、NumPy、SciPy、Matplotlib。在仓库根目录运行：
 
 ```text
-python "src/001 sim-v1.2.2/validate.py"
-python "src/001 sim-v1.2.2/simulate.py" --figure IMG001_01
-python "src/001 sim-v1.2.2/simulate.py" --figure IMG001_02
-python "src/001 sim-v1.2.2/simulate.py" --figure IMG001_03
-python "src/001 sim-v1.2.2/simulate.py" --figure IMG001_04
-python "src/001 sim-v1.2.2/simulate.py" --figure IMG001_05
-python "src/001 sim-v1.2.2/simulate.py" --figure IMG001_06
-python "src/001 sim-v1.2.2/simulate.py" --figure IMG001_07
-python "src/001 sim-v1.2.2/simulate.py" --figure IMG001_08
+python "src/001-sim-v1.2.2/validate.py"
+python "src/001-sim-v1.2.2/simulate.py" --figure IMG001_01
+python "src/001-sim-v1.2.2/simulate.py" --figure IMG001_02
+python "src/001-sim-v1.2.2/simulate.py" --figure IMG001_03
+python "src/001-sim-v1.2.2/simulate.py" --figure IMG001_04
+python "src/001-sim-v1.2.2/simulate.py" --figure IMG001_05
+python "src/001-sim-v1.2.2/simulate.py" --figure IMG001_06
+python "src/001-sim-v1.2.2/simulate.py" --figure IMG001_07
+python "src/001-sim-v1.2.2/simulate.py" --figure IMG001_08
 ```
 
 ### 5.1 基准参数
