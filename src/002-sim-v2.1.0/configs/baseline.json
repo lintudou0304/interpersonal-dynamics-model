@@ -1,0 +1,12 @@
+{
+  "model_version": "v2.0.0-v2.1.0",
+  "parameters": {
+    "alpha": 0.2,
+    "k": 1.0,
+    "delta": 4.0,
+    "I_c": 1.0,
+    "n": 2,
+    "r_c": 1.0,
+    "beta": 2.0
+  }
+}
